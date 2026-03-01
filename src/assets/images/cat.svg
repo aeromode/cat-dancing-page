@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <!-- Body -->
+  <ellipse cx="100" cy="155" rx="55" ry="50" fill="#f4a261"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="85" r="48" fill="#f4a261"/>
+
+  <!-- Left ear -->
+  <polygon points="60,50 50,10 90,42" fill="#f4a261"/>
+  <polygon points="62,48 55,20 85,43" fill="#e76f51"/>
+
+  <!-- Right ear -->
+  <polygon points="140,50 150,10 110,42" fill="#f4a261"/>
+  <polygon points="138,48 145,20 115,43" fill="#e76f51"/>
+
+  <!-- Face markings -->
+  <ellipse cx="100" cy="100" rx="30" ry="22" fill="#ffddd2"/>
+
+  <!-- Eyes -->
+  <ellipse cx="82" cy="78" rx="10" ry="11" fill="white"/>
+  <ellipse cx="118" cy="78" rx="10" ry="11" fill="white"/>
+  <ellipse cx="84" cy="79" rx="6" ry="7" fill="#2d6a4f"/>
+  <ellipse cx="120" cy="79" rx="6" ry="7" fill="#2d6a4f"/>
+  <circle cx="86" cy="77" r="3" fill="black"/>
+  <circle cx="122" cy="77" r="3" fill="black"/>
+  <circle cx="88" cy="75" r="1.5" fill="white"/>
+  <circle cx="124" cy="75" r="1.5" fill="white"/>
+
+  <!-- Nose -->
+  <polygon points="100,94 95,100 105,100" fill="#e76f51"/>
+
+  <!-- Mouth -->
+  <path d="M95,100 Q100,107 105,100" fill="none" stroke="#c1440e" stroke-width="1.5"/>
+
+  <!-- Whiskers left -->
+  <line x1="65" y1="96" x2="92" y2="99" stroke="#888" stroke-width="1.5"/>
+  <line x1="63" y1="101" x2="91" y2="101" stroke="#888" stroke-width="1.5"/>
+  <line x1="65" y1="106" x2="92" y2="103" stroke="#888" stroke-width="1.5"/>
+
+  <!-- Whiskers right -->
+  <line x1="135" y1="96" x2="108" y2="99" stroke="#888" stroke-width="1.5"/>
+  <line x1="137" y1="101" x2="109" y2="101" stroke="#888" stroke-width="1.5"/>
+  <line x1="135" y1="106" x2="108" y2="103" stroke="#888" stroke-width="1.5"/>
+
+  <!-- Front paws -->
+  <ellipse cx="68" cy="198" rx="20" ry="14" fill="#f4a261"/>
+  <ellipse cx="132" cy="198" rx="20" ry="14" fill="#f4a261"/>
+
+  <!-- Toe lines left paw -->
+  <line x1="60" y1="196" x2="60" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="68" y1="194" x2="68" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="76" y1="196" x2="76" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Toe lines right paw -->
+  <line x1="124" y1="196" x2="124" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="132" y1="194" x2="132" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="140" y1="196" x2="140" y2="205" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Tail -->
+  <path d="M155,160 Q185,130 175,105 Q165,80 155,95 Q148,108 158,118 Q168,128 155,160"
+        fill="#f4a261" stroke="#e07a3a" stroke-width="1"/>
+  <path d="M157,95 Q162,80 155,95" fill="#e76f51"/>
+
+  <!-- Belly stripe -->
+  <ellipse cx="100" cy="158" rx="25" ry="28" fill="#ffddd2" opacity="0.6"/>
+
+  <!-- Blush -->
+  <ellipse cx="75" cy="92" rx="10" ry="6" fill="#ffb4a2" opacity="0.5"/>
+  <ellipse cx="125" cy="92" rx="10" ry="6" fill="#ffb4a2" opacity="0.5"/>
+</svg>
